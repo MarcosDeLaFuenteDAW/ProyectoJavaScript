@@ -1,0 +1,61 @@
+body {
+    border: wheat ridge 12px;
+    background-image: url(../imagenes/Sin\ título-1.jpg);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+a {
+    color: rgb(131, 255, 228);
+}
+
+article {
+    border: wheat ridge 8px;
+    background-color: rgba(0, 0, 0, 0.6);
+    margin: 30px;
+    padding: 10px;
+
+    img {
+
+        float: left;
+        margin: 20px;
+
+    }
+
+}
+
+h1 {
+
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    text-shadow: 4px 4px 0px rgba(100, 96, 136, 0.7);
+    text-align: center;
+    font-size: 80px;
+    font-family: 'Lucida Grande';
+}
+
+h2 {
+    font-size: 40px;
+    font-family: 'Lucida Grande';
+    color: #ffffff;
+}
+
+p {
+    padding-left: 40px;
+    padding-right: 40px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+form{
+    padding-left: 40px;
+    padding-top: 10px;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.error{
+ color: red;
+ padding-left: 0px;
+}

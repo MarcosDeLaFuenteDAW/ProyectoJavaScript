@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de creación de cuenta</title>
+    <link rel="stylesheet" href="estilos/madrid.css">
+    <script src="formulario.js" defer></script>
+</head>
+
+<body>
+    <header id="inicio">
+        <h1>Formulario de creación de cuenta</h1>
+    </header>
+
+    <main>
+        <article>
+            <form id="formulario">
+
+                <label>Nombre:</label><br>
+                <input type="text" id="nombre">
+                <p id="errorNombre" class="error"></p>
+
+                <label>Apellido1:</label><br>
+                <input type="text" id="apellido1">
+                <p id="errorApellido1" class="error"></p>
+
+                <label>Apellido 2 (Opcional):</label><br>
+                <input type="text" id="apellido2">
+                <p></p>
+
+                <label>Fecha de nacimiento:</label><br>
+                <input type="date" id="fecha">
+                <p id="errorFecha" class="error"></p>
+
+                <label>E-mail:</label><br>
+                <input type="text" id="email">
+                <p id="errorEmail" class="error"></p>
+
+                <label>Contraseña:</label><br>
+                <input type="text" id="contrasena">
+                <p id="errorContrasena" class="error"></p>
+
+                <label>Repetir contraseña:</label><br>
+                <input type="text" id="contrasena2">
+                <p id="errorContrasena2" class="error"></p>
+
+                <button type="button" onclick="crearCuenta()">Crear cuenta</button>
+                <p id="mensaje" class="error"></p>
+
+            </form>
+            
+        </article>
+    </main>
+    <footer>
+        <p>
+            <a href="index.html">Volver</a><br>
+            Marcos de la Fuente Méndez - Trabajo para el módulo Lenguajes de Marcas
+        </p>
+    </footer>
+</body>
+
+</html>
